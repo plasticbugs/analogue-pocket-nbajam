@@ -1,0 +1,365 @@
+# fresh CMOS: button past the factory-restore screen, two coins, 1P start,
+# then turbo every second and shoot every 200 frames
+150 :IN0 P1 Turbo 1
+158 :IN0 P1 Turbo 0
+450 :IN1 Coin 1 1
+458 :IN1 Coin 1 0
+470 :IN1 Coin 1 1
+478 :IN1 Coin 1 0
+550 :IN1 1 Player Start 1
+558 :IN1 1 Player Start 0
+690 :IN0 P1 Turbo 1
+698 :IN0 P1 Turbo 0
+750 :IN0 P1 Turbo 1
+750 :IN0 P1 Shoot / Block 1
+750 :IN0 P1 Right 1
+758 :IN0 P1 Turbo 0
+770 :IN0 P1 Shoot / Block 0
+810 :IN0 P1 Turbo 1
+818 :IN0 P1 Turbo 0
+840 :IN0 P1 Right 0
+870 :IN0 P1 Turbo 1
+878 :IN0 P1 Turbo 0
+900 :IN0 P1 Up 1
+930 :IN0 P1 Turbo 1
+938 :IN0 P1 Turbo 0
+950 :IN0 P1 Shoot / Block 1
+950 :IN0 P1 Up 0
+970 :IN0 P1 Shoot / Block 0
+990 :IN0 P1 Turbo 1
+998 :IN0 P1 Turbo 0
+1050 :IN0 P1 Turbo 1
+1050 :IN0 P1 Right 1
+1058 :IN0 P1 Turbo 0
+1110 :IN0 P1 Turbo 1
+1118 :IN0 P1 Turbo 0
+1140 :IN0 P1 Right 0
+1150 :IN0 P1 Shoot / Block 1
+1170 :IN0 P1 Turbo 1
+1170 :IN0 P1 Shoot / Block 0
+1178 :IN0 P1 Turbo 0
+1200 :IN0 P1 Up 1
+1230 :IN0 P1 Turbo 1
+1238 :IN0 P1 Turbo 0
+1250 :IN0 P1 Up 0
+1290 :IN0 P1 Turbo 1
+1298 :IN0 P1 Turbo 0
+1350 :IN0 P1 Turbo 1
+1350 :IN0 P1 Shoot / Block 1
+1350 :IN0 P1 Right 1
+1358 :IN0 P1 Turbo 0
+1370 :IN0 P1 Shoot / Block 0
+1410 :IN0 P1 Turbo 1
+1418 :IN0 P1 Turbo 0
+1440 :IN0 P1 Right 0
+1470 :IN0 P1 Turbo 1
+1478 :IN0 P1 Turbo 0
+1500 :IN0 P1 Up 1
+1530 :IN0 P1 Turbo 1
+1538 :IN0 P1 Turbo 0
+1550 :IN0 P1 Shoot / Block 1
+1550 :IN0 P1 Up 0
+1570 :IN0 P1 Shoot / Block 0
+1590 :IN0 P1 Turbo 1
+1598 :IN0 P1 Turbo 0
+1650 :IN0 P1 Turbo 1
+1650 :IN0 P1 Right 1
+1658 :IN0 P1 Turbo 0
+1710 :IN0 P1 Turbo 1
+1718 :IN0 P1 Turbo 0
+1740 :IN0 P1 Right 0
+1750 :IN0 P1 Shoot / Block 1
+1770 :IN0 P1 Turbo 1
+1770 :IN0 P1 Shoot / Block 0
+1778 :IN0 P1 Turbo 0
+1800 :IN0 P1 Up 1
+1830 :IN0 P1 Turbo 1
+1838 :IN0 P1 Turbo 0
+1850 :IN0 P1 Up 0
+1890 :IN0 P1 Turbo 1
+1898 :IN0 P1 Turbo 0
+1950 :IN0 P1 Turbo 1
+1950 :IN0 P1 Shoot / Block 1
+1950 :IN0 P1 Right 1
+1958 :IN0 P1 Turbo 0
+1970 :IN0 P1 Shoot / Block 0
+2010 :IN0 P1 Turbo 1
+2018 :IN0 P1 Turbo 0
+2040 :IN0 P1 Right 0
+2070 :IN0 P1 Turbo 1
+2078 :IN0 P1 Turbo 0
+2100 :IN0 P1 Up 1
+2130 :IN0 P1 Turbo 1
+2138 :IN0 P1 Turbo 0
+2150 :IN0 P1 Shoot / Block 1
+2150 :IN0 P1 Up 0
+2170 :IN0 P1 Shoot / Block 0
+2190 :IN0 P1 Turbo 1
+2198 :IN0 P1 Turbo 0
+2250 :IN0 P1 Turbo 1
+2250 :IN0 P1 Right 1
+2258 :IN0 P1 Turbo 0
+2310 :IN0 P1 Turbo 1
+2318 :IN0 P1 Turbo 0
+2340 :IN0 P1 Right 0
+2350 :IN0 P1 Shoot / Block 1
+2370 :IN0 P1 Turbo 1
+2370 :IN0 P1 Shoot / Block 0
+2378 :IN0 P1 Turbo 0
+2400 :IN0 P1 Up 1
+2430 :IN0 P1 Turbo 1
+2438 :IN0 P1 Turbo 0
+2450 :IN0 P1 Up 0
+2490 :IN0 P1 Turbo 1
+2498 :IN0 P1 Turbo 0
+2550 :IN0 P1 Turbo 1
+2550 :IN0 P1 Shoot / Block 1
+2550 :IN0 P1 Right 1
+2558 :IN0 P1 Turbo 0
+2570 :IN0 P1 Shoot / Block 0
+2610 :IN0 P1 Turbo 1
+2618 :IN0 P1 Turbo 0
+2640 :IN0 P1 Right 0
+2670 :IN0 P1 Turbo 1
+2678 :IN0 P1 Turbo 0
+2700 :IN0 P1 Up 1
+2730 :IN0 P1 Turbo 1
+2738 :IN0 P1 Turbo 0
+2750 :IN0 P1 Shoot / Block 1
+2750 :IN0 P1 Up 0
+2770 :IN0 P1 Shoot / Block 0
+2790 :IN0 P1 Turbo 1
+2798 :IN0 P1 Turbo 0
+2850 :IN0 P1 Turbo 1
+2850 :IN0 P1 Right 1
+2858 :IN0 P1 Turbo 0
+2910 :IN0 P1 Turbo 1
+2918 :IN0 P1 Turbo 0
+2940 :IN0 P1 Right 0
+2950 :IN0 P1 Shoot / Block 1
+2970 :IN0 P1 Turbo 1
+2970 :IN0 P1 Shoot / Block 0
+2978 :IN0 P1 Turbo 0
+3000 :IN0 P1 Up 1
+3030 :IN0 P1 Turbo 1
+3038 :IN0 P1 Turbo 0
+3050 :IN0 P1 Up 0
+3090 :IN0 P1 Turbo 1
+3098 :IN0 P1 Turbo 0
+3150 :IN0 P1 Turbo 1
+3150 :IN0 P1 Shoot / Block 1
+3150 :IN0 P1 Right 1
+3158 :IN0 P1 Turbo 0
+3170 :IN0 P1 Shoot / Block 0
+3210 :IN0 P1 Turbo 1
+3218 :IN0 P1 Turbo 0
+3240 :IN0 P1 Right 0
+3270 :IN0 P1 Turbo 1
+3278 :IN0 P1 Turbo 0
+3300 :IN0 P1 Up 1
+3330 :IN0 P1 Turbo 1
+3338 :IN0 P1 Turbo 0
+3350 :IN0 P1 Shoot / Block 1
+3350 :IN0 P1 Up 0
+3370 :IN0 P1 Shoot / Block 0
+3390 :IN0 P1 Turbo 1
+3398 :IN0 P1 Turbo 0
+3450 :IN0 P1 Turbo 1
+3450 :IN0 P1 Right 1
+3458 :IN0 P1 Turbo 0
+3510 :IN0 P1 Turbo 1
+3518 :IN0 P1 Turbo 0
+3540 :IN0 P1 Right 0
+3550 :IN0 P1 Shoot / Block 1
+3570 :IN0 P1 Turbo 1
+3570 :IN0 P1 Shoot / Block 0
+3578 :IN0 P1 Turbo 0
+3600 :IN0 P1 Up 1
+3630 :IN0 P1 Turbo 1
+3638 :IN0 P1 Turbo 0
+3650 :IN0 P1 Up 0
+3690 :IN0 P1 Turbo 1
+3698 :IN0 P1 Turbo 0
+3750 :IN0 P1 Turbo 1
+3750 :IN0 P1 Shoot / Block 1
+3750 :IN0 P1 Right 1
+3758 :IN0 P1 Turbo 0
+3770 :IN0 P1 Shoot / Block 0
+3810 :IN0 P1 Turbo 1
+3818 :IN0 P1 Turbo 0
+3840 :IN0 P1 Right 0
+3870 :IN0 P1 Turbo 1
+3878 :IN0 P1 Turbo 0
+3900 :IN0 P1 Up 1
+3930 :IN0 P1 Turbo 1
+3938 :IN0 P1 Turbo 0
+3950 :IN0 P1 Shoot / Block 1
+3950 :IN0 P1 Up 0
+3970 :IN0 P1 Shoot / Block 0
+3990 :IN0 P1 Turbo 1
+3998 :IN0 P1 Turbo 0
+4050 :IN0 P1 Turbo 1
+4050 :IN0 P1 Right 1
+4058 :IN0 P1 Turbo 0
+4110 :IN0 P1 Turbo 1
+4118 :IN0 P1 Turbo 0
+4140 :IN0 P1 Right 0
+4150 :IN0 P1 Shoot / Block 1
+4170 :IN0 P1 Turbo 1
+4170 :IN0 P1 Shoot / Block 0
+4178 :IN0 P1 Turbo 0
+4200 :IN0 P1 Up 1
+4230 :IN0 P1 Turbo 1
+4238 :IN0 P1 Turbo 0
+4250 :IN0 P1 Up 0
+4290 :IN0 P1 Turbo 1
+4298 :IN0 P1 Turbo 0
+4350 :IN0 P1 Turbo 1
+4350 :IN0 P1 Shoot / Block 1
+4350 :IN0 P1 Right 1
+4358 :IN0 P1 Turbo 0
+4370 :IN0 P1 Shoot / Block 0
+4410 :IN0 P1 Turbo 1
+4418 :IN0 P1 Turbo 0
+4440 :IN0 P1 Right 0
+4470 :IN0 P1 Turbo 1
+4478 :IN0 P1 Turbo 0
+4500 :IN0 P1 Up 1
+4530 :IN0 P1 Turbo 1
+4538 :IN0 P1 Turbo 0
+4550 :IN0 P1 Shoot / Block 1
+4550 :IN0 P1 Up 0
+4570 :IN0 P1 Shoot / Block 0
+4590 :IN0 P1 Turbo 1
+4598 :IN0 P1 Turbo 0
+4650 :IN0 P1 Turbo 1
+4650 :IN0 P1 Right 1
+4658 :IN0 P1 Turbo 0
+4710 :IN0 P1 Turbo 1
+4718 :IN0 P1 Turbo 0
+4740 :IN0 P1 Right 0
+4750 :IN0 P1 Shoot / Block 1
+4770 :IN0 P1 Turbo 1
+4770 :IN0 P1 Shoot / Block 0
+4778 :IN0 P1 Turbo 0
+4800 :IN0 P1 Up 1
+4830 :IN0 P1 Turbo 1
+4838 :IN0 P1 Turbo 0
+4850 :IN0 P1 Up 0
+4890 :IN0 P1 Turbo 1
+4898 :IN0 P1 Turbo 0
+4950 :IN0 P1 Turbo 1
+4950 :IN0 P1 Shoot / Block 1
+4950 :IN0 P1 Right 1
+4958 :IN0 P1 Turbo 0
+4970 :IN0 P1 Shoot / Block 0
+5010 :IN0 P1 Turbo 1
+5018 :IN0 P1 Turbo 0
+5040 :IN0 P1 Right 0
+5070 :IN0 P1 Turbo 1
+5078 :IN0 P1 Turbo 0
+5100 :IN0 P1 Up 1
+5130 :IN0 P1 Turbo 1
+5138 :IN0 P1 Turbo 0
+5150 :IN0 P1 Shoot / Block 1
+5150 :IN0 P1 Up 0
+5170 :IN0 P1 Shoot / Block 0
+5190 :IN0 P1 Turbo 1
+5198 :IN0 P1 Turbo 0
+5250 :IN0 P1 Turbo 1
+5250 :IN0 P1 Right 1
+5258 :IN0 P1 Turbo 0
+5310 :IN0 P1 Turbo 1
+5318 :IN0 P1 Turbo 0
+5340 :IN0 P1 Right 0
+5350 :IN0 P1 Shoot / Block 1
+5370 :IN0 P1 Turbo 1
+5370 :IN0 P1 Shoot / Block 0
+5378 :IN0 P1 Turbo 0
+5400 :IN0 P1 Up 1
+5430 :IN0 P1 Turbo 1
+5438 :IN0 P1 Turbo 0
+5450 :IN0 P1 Up 0
+5490 :IN0 P1 Turbo 1
+5498 :IN0 P1 Turbo 0
+5550 :IN0 P1 Turbo 1
+5550 :IN0 P1 Shoot / Block 1
+5550 :IN0 P1 Right 1
+5558 :IN0 P1 Turbo 0
+5570 :IN0 P1 Shoot / Block 0
+5610 :IN0 P1 Turbo 1
+5618 :IN0 P1 Turbo 0
+5640 :IN0 P1 Right 0
+5670 :IN0 P1 Turbo 1
+5678 :IN0 P1 Turbo 0
+5700 :IN0 P1 Up 1
+5730 :IN0 P1 Turbo 1
+5738 :IN0 P1 Turbo 0
+5750 :IN0 P1 Shoot / Block 1
+5750 :IN0 P1 Up 0
+5770 :IN0 P1 Shoot / Block 0
+5790 :IN0 P1 Turbo 1
+5798 :IN0 P1 Turbo 0
+5850 :IN0 P1 Turbo 1
+5850 :IN0 P1 Right 1
+5858 :IN0 P1 Turbo 0
+5910 :IN0 P1 Turbo 1
+5918 :IN0 P1 Turbo 0
+5940 :IN0 P1 Right 0
+5950 :IN0 P1 Shoot / Block 1
+5970 :IN0 P1 Turbo 1
+5970 :IN0 P1 Shoot / Block 0
+5978 :IN0 P1 Turbo 0
+6000 :IN0 P1 Up 1
+6030 :IN0 P1 Turbo 1
+6038 :IN0 P1 Turbo 0
+6050 :IN0 P1 Up 0
+6090 :IN0 P1 Turbo 1
+6098 :IN0 P1 Turbo 0
+6150 :IN0 P1 Turbo 1
+6150 :IN0 P1 Shoot / Block 1
+6150 :IN0 P1 Right 1
+6158 :IN0 P1 Turbo 0
+6170 :IN0 P1 Shoot / Block 0
+6210 :IN0 P1 Turbo 1
+6218 :IN0 P1 Turbo 0
+6240 :IN0 P1 Right 0
+6270 :IN0 P1 Turbo 1
+6278 :IN0 P1 Turbo 0
+6300 :IN0 P1 Up 1
+6330 :IN0 P1 Turbo 1
+6338 :IN0 P1 Turbo 0
+6350 :IN0 P1 Shoot / Block 1
+6350 :IN0 P1 Up 0
+6370 :IN0 P1 Shoot / Block 0
+6390 :IN0 P1 Turbo 1
+6398 :IN0 P1 Turbo 0
+6450 :IN0 P1 Turbo 1
+6450 :IN0 P1 Right 1
+6458 :IN0 P1 Turbo 0
+6510 :IN0 P1 Turbo 1
+6518 :IN0 P1 Turbo 0
+6540 :IN0 P1 Right 0
+6550 :IN0 P1 Shoot / Block 1
+6570 :IN0 P1 Turbo 1
+6570 :IN0 P1 Shoot / Block 0
+6578 :IN0 P1 Turbo 0
+6600 :IN0 P1 Up 1
+6630 :IN0 P1 Turbo 1
+6638 :IN0 P1 Turbo 0
+6650 :IN0 P1 Up 0
+6690 :IN0 P1 Turbo 1
+6698 :IN0 P1 Turbo 0
+6750 :IN0 P1 Turbo 1
+6750 :IN0 P1 Shoot / Block 1
+6750 :IN0 P1 Right 1
+6758 :IN0 P1 Turbo 0
+6770 :IN0 P1 Shoot / Block 0
+6810 :IN0 P1 Turbo 1
+6818 :IN0 P1 Turbo 0
+6840 :IN0 P1 Right 0
+6870 :IN0 P1 Turbo 1
+6878 :IN0 P1 Turbo 0
+6900 :IN0 P1 Up 1
+6930 :IN0 P1 Turbo 1
+6938 :IN0 P1 Turbo 0

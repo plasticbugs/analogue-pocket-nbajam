@@ -178,3 +178,7 @@ that died belong here as much as the one that lived.
   reaches the machine on hardware: if colours garble or the picture tears,
   try the SDRAM bring-up switches first and say so -- the read pace was
   chosen at 5.859.
+- 2026-12-30, `82a29ca1…` (Tournament Edition recognised by its speech ROMs,
+  so rev 2.1 runs with the right protection): **not run on a Pocket**, no
+  hardware to hand. Checked in simulation only. If TE misbehaves on it, first
+  ask which romset and the md5 of the .rom file.

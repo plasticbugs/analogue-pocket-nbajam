@@ -1,5 +1,15 @@
 # NBA Jam for Analogue Pocket — 0.3.0
 
+## Unreleased: Tournament Edition rev 2.1
+
+- **Tournament Edition rev 2.1** (2/06/94, MAME's `nbajamte2`) has its own
+  recipe (`nbajamte2.mra`), its own entry in the game list and its own save.
+  Rev 4.0 is unchanged and still `nbajamte.rom`.
+- Until now the core gave any Tournament Edition revision except 4.0 (3/23/94)
+  the original NBA Jam's copy protection, which corrupted the game. It now
+  recognises them all.
+- Checked in simulation against MAME; not yet run on a Pocket.
+
 ## New in 0.3.0: Analogizer support
 
 NBA Jam and Tournament Edition now work with RndMnkIII's

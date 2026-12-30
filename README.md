@@ -1,7 +1,7 @@
 # NBA Jam — Analogue Pocket core (openFPGA)
 
 **NBA Jam** (Midway, 1993, rev 3.01) and **NBA Jam Tournament Edition**
-(Midway, 1994, rev 4.0 3/23/94) on the Analogue Pocket: Midway's
+(Midway, 1994, rev 4.0 3/23/94, or rev 2.1 2/06/94) on the Analogue Pocket: Midway's
 T-unit board in gateware — the TMS34010 graphics CPU at 50 MHz, the DMA
 blitter, two 512×512 16-bit frame buffers, a 32K-colour palette, and the
 Williams ADPCM sound board (MC6809E, YM2151, OKI MSM6295, DAC). Nothing is
@@ -13,7 +13,8 @@ emulated in software.
 The two games are the same board: Tournament Edition differs only in its
 copy-protection table (and where it answers) and where the sound board keeps
 its 43 bytes of hidden RAM. Pick the game from the list when the core starts;
-the core recognises which one it was given from the ROM itself.
+the core recognises which one it was given from the ROM itself (by the speech
+ROMs, which every Tournament Edition revision shares).
 
 | board part | implementation | verified by |
 |---|---|---|
@@ -86,11 +87,14 @@ Analogizer has been tried with this core yet).
 ```sh
 python3 mra_build.py nbajam.mra nbajam.zip        # nbajam.rom
 python3 mra_build.py nbajamte.mra nbajamte.zip    # nbajamte.rom
+python3 mra_build.py nbajamte2.mra nbajamte2.zip  # nbajamte2.rom: rev 2.1, optional
 ```
 
 The builder needs only Python 3. It reads the MAME zip (or a directory of loose
 files), checks every ROM's CRC32, and verifies the finished image against a
-known md5. Copy the results to `Assets/nbajam/common/` on the SD card.
+known md5. Rev 2.1 is MAME's `nbajamte2`: use a complete (non-merged)
+`nbajamte2.zip`, or a merged `nbajamte.zip`. Copy the results to
+`Assets/nbajam/common/` on the SD card.
 
 ## Building the core
 

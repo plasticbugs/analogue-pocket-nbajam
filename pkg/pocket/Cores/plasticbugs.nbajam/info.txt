@@ -1,6 +1,7 @@
 NBA Jam              Midway, 1993 (rev 3.01 4/07/93)
 NBA Jam Tournament Edition
-                     Midway, 1994 (rev 4.0 3/23/94)
+                     Midway, 1994 (rev 4.0 3/23/94;
+                     rev 2.1 2/06/94 also)
 
 Pick the game from the list when you start the core.
 
@@ -14,7 +15,8 @@ ROMs are not included. Build the images
 from your own MAME romsets with
 mra_build.py and nbajam.mra / nbajamte.mra,
 and copy them to Assets/nbajam/common/
-(nbajam.rom, nbajamte.rom).
+(nbajam.rom, nbajamte.rom, and
+nbajamte2.rom for TE rev 2.1).
 
 Laid out like the arcade panel:
 * Y  turbo      (R also)

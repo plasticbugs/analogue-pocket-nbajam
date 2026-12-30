@@ -113,21 +113,23 @@ module nbajam_mem (
     logic        pop_sd, pop_sr;
     // the 6809's 128 KB is 64K words: sram_port's 16-bit address is enough
 
-    // Which game: the program region's bytes summed as they arrive, as the
+    // Which game: the OKI speech region's bytes summed as they arrive, as the
     // Pleiads/Phoenix core does, each byte once (nb is one clock per byte however
-    // long the loader holds its strobe).  Known sums: NBA Jam 0x06fc3c29,
-    // Tournament Edition 0x09745c8d (tools: sum of image bytes 0x800000-0x8fffff).
-    // Anything else runs as NBA Jam.  Decided when the download ends, before the
-    // core leaves reset.
-    localparam logic [31:0] SUM_TE = 32'h09745c8d;
-    logic [31:0] prog_sum;
+    // long the loader holds its strobe).  The speech ROMs, not the program: every
+    // Tournament Edition revision MAME knows (proto 2.00 to 5.2) has the same u12
+    // and u13 and the same protection, and differs only in the program.  Known
+    // sums: NBA Jam 0x0657c8a2, Tournament Edition 0x0653d17b (tools: sum of
+    // image bytes 0x900000-0x9fffff).  Anything else runs as NBA Jam.  Decided
+    // when the download ends, before the core leaves reset.
+    localparam logic [31:0] SUM_TE = 32'h0653d17b;
+    logic [31:0] oki_sum;
     logic        dl_active_d;
     always_ff @(posedge clk) begin
         dl_active_d <= dl_active;
         if (init) game_te <= 1'b0;
-        if (dl_active && !dl_active_d) prog_sum <= '0;
-        else if (nb && dl_addr >= 25'h0800000 && dl_addr < 25'h0900000) prog_sum <= prog_sum + {24'd0, dl_data};
-        if (!dl_active && dl_active_d) game_te <= (prog_sum == SUM_TE);
+        if (dl_active && !dl_active_d) oki_sum <= '0;
+        else if (nb && dl_addr >= 25'h0900000 && dl_addr < 25'h0a00000) oki_sum <= oki_sum + {24'd0, dl_data};
+        if (!dl_active && dl_active_d) game_te <= (oki_sum == SUM_TE);
     end
 
     always_ff @(posedge clk) begin
