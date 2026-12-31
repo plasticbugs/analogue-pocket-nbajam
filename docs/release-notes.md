@@ -1,16 +1,27 @@
-# NBA Jam for Analogue Pocket — 0.3.0
+# NBA Jam for Analogue Pocket — 0.4.0
 
-## Unreleased: Tournament Edition rev 2.1
+## New in 0.4.0: Tournament Edition rev 2.1
 
 - **Tournament Edition rev 2.1** (2/06/94, MAME's `nbajamte2`) has its own
   recipe (`nbajamte2.mra`), its own entry in the game list and its own save.
   Rev 4.0 is unchanged and still `nbajamte.rom`.
 - Until now the core gave any Tournament Edition revision except 4.0 (3/23/94)
   the original NBA Jam's copy protection, which corrupted the game. It now
-  recognises them all.
-- Checked in simulation against MAME; not yet run on a Pocket.
+  recognises Tournament Edition by its speech ROMs, which every revision in
+  MAME shares. Only 2.1 and 4.0 have a recipe and have been checked.
+- To build it, use a complete `nbajamte2` romset or a merged `nbajamte.zip`
+  (a small "split" `nbajamte2.zip` lacks most of the files), and copy
+  `nbajamte2.rom` to `Assets/nbajam/common/`:
 
-## New in 0.3.0: Analogizer support
+      python3 mra_build.py nbajamte2.mra nbajamte2.zip   # md5 6b95840884db67dbf7d5eee0e85b35c3
+
+- **This build has been checked in simulation against MAME, but not yet run
+  on a Pocket.** If anything misbehaves, please open an issue and say which
+  game and the md5 of its `.rom` file; 0.3.1 is still available.
+
+---
+
+## 0.3.0: Analogizer support
 
 NBA Jam and Tournament Edition now work with RndMnkIII's
 [Analogizer](https://github.com/RndMnkIII/Analogizer) adapter: the board's own
